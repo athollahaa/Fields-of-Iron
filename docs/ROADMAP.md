@@ -17,6 +17,6 @@ Tiap tahap dimulai setelah rencananya disetujui. Kode F01, F02, dan seterusnya d
 
 - [ ] Dokumen inti direview
 - [ ] Batas Godot web export dan GitHub Pages dicek di docs resmi
-- [ ] Branch `master` dan `preview` siap
+- [x] Branch `main` dan `preview` siap
 
 Keputusan "prototype ini seru atau tidak" diambil setelah tahap 1. Kalau belum seru, bagian intinya direvisi dulu sebelum lanjut ke tahap 2.

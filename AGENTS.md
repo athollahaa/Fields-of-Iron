@@ -23,9 +23,9 @@ Read docs/DECISIONS.md and docs/ROADMAP.md before starting work.
 - Check prices, free limits, licences, and version features at the official source, or say they are unverified.
 
 ## Release flow
-- `master` = main server. `preview` = test server. Hosting is GitHub only.
-- The AI commits and pushes to `preview`, then opens a Pull Request from `preview` to `master`.
-- The AI never pushes to `master` and never merges. Only the user merges.
+- `main` = main server. `preview` = test server. Hosting is GitHub only.
+- The AI commits and pushes to `preview`, then opens a Pull Request from `preview` to `main`.
+- The AI never pushes to `main` and never merges. Only the user merges.
 - Every update ends with three links: main server, test server, Pull Request.
 - Never delete `preview`. Never commit passwords or API keys.
 - This game is separate from `monsoon-line`. Do not mix their code, assets, or names.

@@ -4,6 +4,7 @@ Keputusan yang diganti tidak dihapus, tapi statusnya diubah jadi `Replaced`.
 
 | Date | Topic | Decision | Reason | Status |
 |---|---|---|---|---|
+| 2027-01-01 | Nama game | Fields of Iron | Pilihan pemilik game | Active |
 | 2027-01-01 | Dimensi | 2.5D: 3D sederhana, kamera miring | Senjata dan armor bisa diganti tanpa menggambar ulang semua animasi | Active |
 | 2027-01-01 | Genre | RPG single-player | Cocok untuk cerita perang yang emosional, dan tidak butuh server game | Active |
 | 2027-01-01 | Dunia | Mirip Perang Dunia I + sihir. Manusia vs Elf + Roh, Beast sebagai ras sampingan | Pilihan pemilik game | Active |
@@ -23,7 +24,7 @@ Keputusan yang diganti tidak dihapus, tapi statusnya diubah jadi `Replaced`.
 | 2027-01-01 | Harga | Gratis selamanya, tanpa iklan | Pilihan pemilik game | Active |
 | 2027-01-01 | Engine | Godot | Banyak level, animasi, quest, dan inventory | Active |
 | 2027-01-01 | Save dan offline | Progress disimpan di browser, game bisa dimainkan offline | Tidak butuh server | Active |
-| 2027-01-01 | Hosting | GitHub saja. Branch `preview` = test server, `master` = server utama | Alur ini sudah dipakai pemilik di project lain | Active |
+| 2027-01-01 | Hosting | GitHub saja. Branch `preview` = test server, `main` = server utama. AI mengurus push sampai Pull Request, pemilik yang merge | Alur ini sudah dipakai pemilik di project lain | Active |
 | 2027-01-01 | Repo | Repo sendiri: `athollahaa/Fields-of-Iron`, terpisah dari `monsoon-line` | Dua game berbeda, supaya tidak bertabrakan | Active |
 
 ## Open
@@ -32,8 +33,7 @@ Belum diputuskan. AI tidak boleh memutuskan ini sendiri.
 
 | Topic | Pertanyaan | Saran |
 |---|---|---|
-| Nama game | Apakah "Fields of Iron" nama final? | - |
-| Logo | Seperti apa logonya? | Bahas setelah nama final |
+| Logo | Seperti apa logonya? | - |
 | MC | Siapa nama dan latar belakangnya? | Bahas di PLOT.md |
 | Sihir manusia | Apakah manusia, termasuk MC, bisa memakai sihir? | Bahas sebelum mendesain skill |
 | Zona | Apa tema 3 zona, dan mana yang pertama? | Contoh yang pernah dibahas: hutan, tambang, garis depan |

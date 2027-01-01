@@ -1,7 +1,5 @@
 # Game concept: Fields of Iron
 
-> "Fields of Iron" diambil dari nama repo. Status nama final: lihat bagian Open di [DECISIONS.md](DECISIONS.md).
-
 ## Pitch
 
 Seorang medis manusia di garis depan perang melawan Elf dan Roh berusaha menyelamatkan sebanyak mungkin orang, dan dunia tidak melupakan mereka yang gagal ia selamatkan.
