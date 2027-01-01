@@ -11,6 +11,7 @@ Keputusan yang diganti tidak dihapus, tapi statusnya diubah jadi `Replaced`.
 | 2027-01-01 | Skala dunia | Camp + 3 zona, bukan open world penuh | Open world terlalu besar untuk game pertama di browser | Active |
 | 2027-01-01 | Porsi main | 70% menyelamatkan, bahan, dan upgrade; 30% pertempuran | Peran medis tetap jadi inti | Active |
 | 2027-01-01 | Aturan gagal | Target mati permanen dan berganti, sampai percobaan keempat. Setelah itu cerita lanjut tanpa resources dan item khusus | Kegagalan punya akibat, tapi pemain tidak buntu | Active |
+| 2027-01-01 | Item khusus | Hanya membuka quest atau dialog sampingan di zona lain. Tidak memengaruhi misi dan cerita utama | Pemain yang gagal mendapatkannya tetap bisa menamatkan cerita | Active |
 | 2027-01-01 | Jenis misi | Misi utama wajib (ada yang berbatas waktu, ada yang tidak) dan misi sampingan opsional | Pemain punya waktu untuk leveling, grinding, explore, dan save | Active |
 | 2027-01-01 | Jeda misi | Misi tertentu bisa ditunda di area aman. Misi berikutnya mulai saat pemain keluar dari area itu | Sama seperti di atas | Active |
 | 2027-01-01 | Cerita | Satu alur + akibat kecil | Emosional tanpa harus menulis banyak versi cerita | Active |
@@ -37,7 +38,6 @@ Belum diputuskan. AI tidak boleh memutuskan ini sendiri.
 | Sihir manusia | Apakah manusia, termasuk MC, bisa memakai sihir? | Bahas sebelum mendesain skill |
 | Zona | Apa tema 3 zona, dan mana yang pertama? | Contoh yang pernah dibahas: hutan, tambang, garis depan |
 | Musuh saat grinding | Siapa yang dilawan saat grinding? | Beast. Elf dan Roh dibuat jarang dan bermakna, supaya suasana tragisnya terjaga |
-| Item khusus | Bolehkah item yang terlewat mengunci cerita utama? | Tidak. Cukup membuka quest dan dialog tambahan |
 | Autosave | Apakah game langsung autosave saat prajurit mati? | Ya, supaya kematian tidak bisa dibatalkan dengan menutup game |
 | Gagal misi sampingan | Apakah aturan 4 percobaan berlaku juga di sini? | - |
 | Backup save | Perlu tombol Export Save? | Ya, karena save hilang kalau data browser dihapus |

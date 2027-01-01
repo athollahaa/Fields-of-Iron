@@ -25,7 +25,7 @@ Kolom "Done when" masih draft dan boleh direvisi.
 | F11 | Senjata dan armor | Must | Bisa didapat, dipakai, di-upgrade, dan terlihat di karakter |
 | F12 | Teknik atau sihir | Must | MC punya skill yang bisa dipakai. Bentuknya menunggu keputusan soal sihir manusia |
 | F13 | Dialog dan akibat kecil | Must | Siapa yang selamat mengubah dialog atau isi camp |
-| F14 | Item khusus | Must | Item dari misi bisa membuka quest atau dialog lain |
+| F14 | Item khusus | Must | Item dari misi bisa membuka quest atau dialog sampingan, dan cerita utama tetap bisa tamat tanpanya |
 | F15 | Save dan load | Must | Progress dan daftar yang mati tetap ada setelah browser ditutup |
 | F16 | Musik dan efek suara | Must | Ada di camp, zona, pertempuran, dan momen penting, dan volumenya bisa diatur |
 | F17 | Bisa dipasang dan offline | Must | Setelah download pertama, game bisa dibuka tanpa internet |

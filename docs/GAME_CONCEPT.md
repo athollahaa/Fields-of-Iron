@@ -59,7 +59,7 @@ Referensi, hanya untuk rasa dan mekanik (bukan karakter, nama, atau art):
 3. Ini berlaku sampai percobaan keempat.
 4. Kalau percobaan keempat gagal, misi gagal dan MC dipaksa maju ke misi berikutnya tanpa resources dan tanpa item khusus dari misi itu.
 
-Item khusus bisa membuka quest atau dialog dengan NPC di zona lain. Contoh: tanpa Kalung Silver, pemain kehilangan interaksi dengan NPC Medis di zona terakhir.
+Item khusus berfungsi untuk membuka quest atau dialog dengan NPC di zona lain. Efeknya hanya sampingan, dan tidak memengaruhi keberhasilan MC dalam menyelesaikan misi maupun cerita utama. Contoh: tanpa Kalung Silver, pemain kehilangan interaksi dengan NPC Medis di zona terakhir.
 
 ## Progress
 
