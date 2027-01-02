@@ -29,7 +29,7 @@ Teknologi mirip Perang Dunia I (parit, senapan mesin, gas), ditambah sihir. Duni
 - **Beruang hitam bertulang:** mutasi membuat tulang tumbuh di bahu dan kening, dan berfungsi sebagai armor.
 - Beast lain menyusul, dengan dasar hewan buas pada umumnya.
 
-**MC: Nervis Marker**, medis dari pihak manusia yang ikut ke garis depan.
+**MC: Nervis Marker**, mantan dokter desa berusia 30 tahun yang menjadi medis di garis depan. Latar belakangnya ada di [PLOT.md](PLOT.md).
 
 ### Sihir dan Mana
 
@@ -83,7 +83,25 @@ Zona pembuka. Elf dan manusia sama-sama tertahan, dan tidak ada yang bisa menyer
 
 - Berjalan cepat atau lambat, berpindah dari cover ke cover (tempat berlindung).
 - Sesekali menembak musuh, supaya risiko tertembak tiba-tiba berkurang.
-- Prajurit musuh yang mati akan digantikan prajurit lain setelah jeda waktu tertentu, supaya suasana perangnya tetap berlanjut.
+- Prajurit musuh yang mati akan digantikan prajurit lain setelah jeda waktu tertentu, supaya suasana perangnya tetap berlanjut. Musuh pengganti memberi Exp yang makin kecil.
+
+**Kondisi korban:** tiap korban punya waktunya sendiri, dan bisa mati karena dua hal:
+
+- Kondisinya makin kritis. Basic Healing bisa memperlambatnya.
+- Ia tiba-tiba tertembak lawan dan langsung tewas. Peluangnya kecil, tapi bisa terjadi.
+
+**Kalau gagal di misi ini:**
+
+- **Satu korban mati:** kembali ke checkpoint. Yang mati diganti target lain, dan korban yang sudah sampai di camp tetap aman. Jasad target yang gagal diselamatkan tetap terlihat di medan perang.
+- **Nervis tertembak dan kalah:** misi diulang dari awal. Ketiga target mati dan digantikan target lain.
+- Totalnya tetap 4 percobaan, sesuai aturan misi utama.
+
+**Hutan kecil (area netral):** ada di zona 1 untuk misi lain yang berhubungan, misalnya:
+
+- Mengumpulkan kayu dan kulit Beast untuk membenahi tenda camp.
+- Mencari tanaman herbal untuk meracik obat darurat.
+
+Beast di sini tidak terlalu sulit, misalnya hanya serigala, ular, dan elang buas.
 
 Zona lain dibahas setelah zona pertama berhasil dites.
 
@@ -106,6 +124,8 @@ Aturan misi utama:
 4. Kalau percobaan keempat gagal, misi gagal dan MC dipaksa maju ke misi berikutnya tanpa resources dan tanpa item khusus dari misi itu.
 
 **Autosave:** game langsung menyimpan saat prajurit yang menjadi target misi mati. Kesalahan itu tidak bisa dibatalkan dalam satu career. Untuk menyelamatkan karakter yang sudah mati, pemain harus memulai game dari awal.
+
+**Save hasil export:** game menolak save yang lebih lama dari progress terakhir career itu di browser yang sama.
 
 **Misi sampingan:** kalau gagal, MC kembali ke checkpoint dan harus mengambil ulang misinya untuk mulai lagi.
 

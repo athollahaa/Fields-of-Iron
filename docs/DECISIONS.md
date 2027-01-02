@@ -39,6 +39,15 @@ Keputusan yang diganti tidak dihapus, tapi statusnya diubah jadi `Replaced`.
 | 2027-01-02 | Armor | Gaya Perang Dunia I untuk semua pihak. Helm Elf tidak menutup telinga, perlengkapan Roh berukuran kecil | Pilihan pemilik game | Active |
 | 2027-01-02 | Budget tools | Tidak ada. Pakai tools gratis, dan tanya dulu kalau mau memakai yang berlisensi | Pilihan pemilik game | Active |
 | 2027-01-02 | Link di laporan update | Link main server dikirim sekali di awal. Update berikutnya hanya link test server dan Pull Request | Pilihan pemilik game | Active |
+| 2027-01-02 | Logo | Logo 1 (prajurit terluka), versi berwarna | Pilihan pemilik game | Active |
+| 2027-01-02 | Target mati di misi pertama | Kembali ke checkpoint dan target diganti. Yang sudah di camp tetap aman. Jasad target yang gagal tetap terlihat | Kegagalan pemain tetap terasa | Active |
+| 2027-01-02 | Waktu korban | Tiap korban punya waktu sendiri, diperlambat Basic Healing. Ada peluang kecil korban tertembak dan langsung tewas | Sihir medis berguna, dan perang terasa berbahaya | Active |
+| 2027-01-02 | Import save | Save yang lebih lama dari progress terakhir di browser itu ditolak | Autosave tidak bisa dilewati dengan save lama | Active |
+| 2027-01-02 | MC tertembak | Misi diulang dari awal. Ketiga target mati dan digantikan target lain | Pilihan pemilik game | Active |
+| 2027-01-02 | Exp dari musuh pengganti | Makin lama makin kecil | Mencegah farming Exp tanpa henti | Active |
+| 2027-01-02 | Hutan kecil di zona pertama | Area netral untuk misi resources dan herbal. Beast-nya mudah: serigala, ular, elang buas | Ada misi lain yang berhubungan di sana | Active |
+| 2027-01-02 | Isi prototype | Misi pertama dengan bentuk kotak sederhana | Langsung menguji bagian inti | Active |
+| 2027-01-02 | Latar belakang Nervis | Mantan dokter umum desa, 30 tahun. Detail di [PLOT.md](PLOT.md) | Pilihan pemilik game | Active |
 
 ## Open
 
@@ -46,13 +55,9 @@ Belum diputuskan. AI tidak boleh memutuskan ini sendiri.
 
 | Topic | Pertanyaan | Saran |
 |---|---|---|
-| Logo | Mana yang dipilih dari 3 konsep? | Logo 3 untuk judul game |
-| Target mati di misi 3 orang | Apa yang terjadi kalau salah satu dari 3 orang mati? | Kembali ke checkpoint, yang mati diganti target baru di titik lain, dan yang sudah sampai di camp tetap aman. Total tetap 4 percobaan |
-| Batas waktu misi pertama | Apakah penyelamatannya berbatas waktu? | Ya, tiap korban punya waktu sendiri, dan Basic Healing memperlambatnya |
-| Import save | Save lama yang di-import bisa menghidupkan lagi prajurit yang mati. Dibolehkan? | Tolak save yang lebih lama dari progress career yang sama di browser itu |
-| MC tertembak | Apa yang terjadi kalau Nervis sendiri yang kalah? | Dihitung sebagai satu percobaan gagal |
-| Exp dari musuh pengganti | Musuh yang terus diganti bisa ditembaki tanpa henti untuk Exp. Dibatasi? | Ya, musuh pengganti memberi Exp yang makin kecil |
-| Beast di Chapter 1 | Zona pertama adalah medan perang, jadi belum ada Beast. Perlu area netral kecil? | Belum. Tunggu zona pertama dites |
-| Isi prototype | Apakah prototype memakai misi pertama? | Ya, dengan bentuk kotak sederhana |
+| Nervis kalah setelah ada yang selamat | Kalau Nervis kalah saat sebagian korban sudah di camp, apakah mereka ikut mati? | Tidak. Yang sudah di camp tetap aman, hanya yang masih di medan perang yang mati |
+| Korban tertembak tiba-tiba | Bisakah pemain menurunkan risikonya? | Ya. Peluangnya turun kalau korban dibawa ke cover atau penembak di sekitarnya dikalahkan |
+| Ikon game | Apakah kepala prajurit dari logo dipakai sebagai ikon? | Ya |
+| Batas level per chapter | Perlu ada batas level di setiap chapter? | Dipertimbangkan di update berikutnya |
 | Zona 2 dan 3 | Apa temanya? | Dibahas setelah zona pertama dites |
-| Latar belakang Nervis | Siapa dia sebelum perang, dan apa tujuannya? | Bahas di PLOT.md |
+| Cerita lengkap | Apa tujuan Nervis, dan bagaimana akhirnya? | Bahas di PLOT.md |

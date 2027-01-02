@@ -41,5 +41,8 @@ Read docs/DECISIONS.md and docs/ROADMAP.md before starting work.
 - `docs/PRD.md`: features and when each one is done
 - `docs/DECISIONS.md`: what was agreed, and what is still open
 - `docs/ROADMAP.md`: stages and progress
+- `docs/PLOT.md`: characters and story
+- `docs/ASET.md`: every asset, with its source and licence
+- `assets/logo/`: logo and icon
 
 Each fact lives in one file. Update the affected docs in the same update as the code.
