@@ -26,6 +26,19 @@ Keputusan yang diganti tidak dihapus, tapi statusnya diubah jadi `Replaced`.
 | 2027-01-01 | Save dan offline | Progress disimpan di browser, game bisa dimainkan offline | Tidak butuh server | Active |
 | 2027-01-01 | Hosting | GitHub saja. Branch `preview` = test server, `main` = server utama. AI mengurus push sampai Pull Request, pemilik yang merge | Alur ini sudah dipakai pemilik di project lain | Active |
 | 2027-01-01 | Repo | Repo sendiri: `athollahaa/Fields-of-Iron`, terpisah dari `monsoon-line` | Dua game berbeda, supaya tidak bertabrakan | Active |
+| 2027-01-02 | Ras | Ciri tiap ras ditetapkan, termasuk tinggi Roh 30-50 cm dan contoh Beast. Detail di [GAME_CONCEPT.md](GAME_CONCEPT.md) | Pilihan pemilik game | Active |
+| 2027-01-02 | Nama MC | Nervis Marker | Pilihan pemilik game | Active |
+| 2027-01-02 | Sihir manusia | Bisa, tapi hanya sihir dasar, seperti Basic Healing dan Lesser Adrenaline | Batas Mana manusia kecil | Active |
+| 2027-01-02 | Zona pertama | Garis depan yang buntu. Misi pertama: selamatkan 3 orang dan ambil 2 kotak peluru | Zona pembuka | Active |
+| 2027-01-02 | Zona lain | Dibahas setelah zona pertama berhasil dites | Fokus ke satu zona dulu | Active |
+| 2027-01-02 | Musuh yang mati | Digantikan prajurit lain setelah jeda waktu tertentu | Suasana perang tetap berlanjut | Active |
+| 2027-01-02 | Musuh saat grinding | Elf dan Roh di medan perang dan area netral. Beast hanya di area netral. Semuanya memberi Exp dan resources | Beast adalah hewan buas yang menjaga teritorinya | Active |
+| 2027-01-02 | Autosave | Langsung saat prajurit target misi mati. Hanya bisa diulang dengan memulai game dari awal | Pemain tidak bisa menghindari akibat kesalahannya | Active |
+| 2027-01-02 | Gagal misi sampingan | Kembali ke checkpoint, lalu ambil ulang misinya. Di zona pertama tidak dibuat terlalu susah | Pilihan pemilik game | Active |
+| 2027-01-02 | Backup save | Ada fitur Export Save | Save hilang kalau data browser dihapus | Active |
+| 2027-01-02 | Armor | Gaya Perang Dunia I untuk semua pihak. Helm Elf tidak menutup telinga, perlengkapan Roh berukuran kecil | Pilihan pemilik game | Active |
+| 2027-01-02 | Budget tools | Tidak ada. Pakai tools gratis, dan tanya dulu kalau mau memakai yang berlisensi | Pilihan pemilik game | Active |
+| 2027-01-02 | Link di laporan update | Link main server dikirim sekali di awal. Update berikutnya hanya link test server dan Pull Request | Pilihan pemilik game | Active |
 
 ## Open
 
@@ -33,14 +46,13 @@ Belum diputuskan. AI tidak boleh memutuskan ini sendiri.
 
 | Topic | Pertanyaan | Saran |
 |---|---|---|
-| Logo | Seperti apa logonya? | - |
-| MC | Siapa nama dan latar belakangnya? | Bahas di PLOT.md |
-| Sihir manusia | Apakah manusia, termasuk MC, bisa memakai sihir? | Bahas sebelum mendesain skill |
-| Zona | Apa tema 3 zona, dan mana yang pertama? | Contoh yang pernah dibahas: hutan, tambang, garis depan |
-| Musuh saat grinding | Siapa yang dilawan saat grinding? | Beast. Elf dan Roh dibuat jarang dan bermakna, supaya suasana tragisnya terjaga |
-| Autosave | Apakah game langsung autosave saat prajurit mati? | Ya, supaya kematian tidak bisa dibatalkan dengan menutup game |
-| Gagal misi sampingan | Apakah aturan 4 percobaan berlaku juga di sini? | - |
-| Backup save | Perlu tombol Export Save? | Ya, karena save hilang kalau data browser dihapus |
-| Armor | Bentuk armor di era ini? | Helm baja, mantel parit, masker gas, pelat dada |
-| Budget tools | Apakah ada budget untuk tool berbayar? | Mulai dari yang gratis, dan tanya dulu sebelum membayar |
-| Link test dan utama | Bagaimana GitHub menampilkan keduanya secara terpisah? | Cek docs resmi GitHub Pages sebelum setup |
+| Logo | Mana yang dipilih dari 3 konsep? | Logo 3 untuk judul game |
+| Target mati di misi 3 orang | Apa yang terjadi kalau salah satu dari 3 orang mati? | Kembali ke checkpoint, yang mati diganti target baru di titik lain, dan yang sudah sampai di camp tetap aman. Total tetap 4 percobaan |
+| Batas waktu misi pertama | Apakah penyelamatannya berbatas waktu? | Ya, tiap korban punya waktu sendiri, dan Basic Healing memperlambatnya |
+| Import save | Save lama yang di-import bisa menghidupkan lagi prajurit yang mati. Dibolehkan? | Tolak save yang lebih lama dari progress career yang sama di browser itu |
+| MC tertembak | Apa yang terjadi kalau Nervis sendiri yang kalah? | Dihitung sebagai satu percobaan gagal |
+| Exp dari musuh pengganti | Musuh yang terus diganti bisa ditembaki tanpa henti untuk Exp. Dibatasi? | Ya, musuh pengganti memberi Exp yang makin kecil |
+| Beast di Chapter 1 | Zona pertama adalah medan perang, jadi belum ada Beast. Perlu area netral kecil? | Belum. Tunggu zona pertama dites |
+| Isi prototype | Apakah prototype memakai misi pertama? | Ya, dengan bentuk kotak sederhana |
+| Zona 2 dan 3 | Apa temanya? | Dibahas setelah zona pertama dites |
+| Latar belakang Nervis | Siapa dia sebelum perang, dan apa tujuannya? | Bahas di PLOT.md |

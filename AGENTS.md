@@ -13,6 +13,7 @@ Read docs/DECISIONS.md and docs/ROADMAP.md before starting work.
 - If something is ambiguous, stop and discuss it. Do not guess. Silence is not approval.
 - Do not decide anything listed under Open in docs/DECISIONS.md alone.
 - Approval is per stage: show a plan, wait for approval, then do the whole stage.
+- There is no tool budget. Use free-licence tools, and ask before using anything that needs a paid or restricted licence.
 - Always ask before spending money, creating accounts, changing engine or hosting, deleting files or assets, rewriting Git history, or dropping a feature.
 - When asked to explain ("jelaskan"), do not change or run anything. Explain in detail and wait for approval.
 - Record each decision in docs/DECISIONS.md as soon as the user makes it.
@@ -26,7 +27,7 @@ Read docs/DECISIONS.md and docs/ROADMAP.md before starting work.
 - `main` = main server. `preview` = test server. Hosting is GitHub only.
 - The AI commits and pushes to `preview`, then opens a Pull Request from `preview` to `main`.
 - The AI never pushes to `main` and never merges. Only the user merges.
-- Every update ends with three links: main server, test server, Pull Request.
+- Send the main server link once, when it first goes live. After that, every update ends with two links: test server and Pull Request.
 - Never delete `preview`. Never commit passwords or API keys.
 - This game is separate from `monsoon-line`. Do not mix their code, assets, or names.
 
